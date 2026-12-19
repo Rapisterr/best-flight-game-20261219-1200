@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skyforge Courier — island flight game</title>
+<link rel="stylesheet" href="src/cockpit-style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky-canvas" width="1280" height="720"></canvas>
+  <div id="title-card">
+    <h1>SKYFORGE COURIER</h1>
+    <p class="tagline">Thread the rings, drop the cargo, grease the landing — one little island, one brave prop plane.</p>
+    <div class="mission-cards">
+      <div class="mission-card"><b>1 · RING RUN</b><span>Fly through 8 sky rings over coast, river and town.</span></div>
+      <div class="mission-card"><b>2 · CARGO DROP</b><span>Line up over the harbour target and release the crate.</span></div>
+      <div class="mission-card"><b>3 · GOLDEN LANDING</b><span>Bring her home: gentle touchdown on Runway 09.</span></div>
+    </div>
+    <p class="controls-line">W/S throttle · ↑/↓ pitch · ←/→ bank &amp; turn · A/D rudder · Space drop cargo · C cockpit view · P pause · R reset</p>
+    <button id="takeoff-button" type="button">TAKE OFF</button>
+    <p class="hint-line">Mouse steers too — hold and drag. Watch fuel, mind the stall, land soft.</p>
+  </div>
+  <div id="pause-card" hidden><h2>PAUSED</h2><p>Press P to keep flying.</p></div>
+  <div id="end-card" hidden>
+    <h2 id="end-title">SORTIE COMPLETE</h2>
+    <p id="end-detail"></p>
+    <button id="again-button" type="button">FLY AGAIN</button>
+  </div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
